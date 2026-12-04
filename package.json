@@ -1,0 +1,1 @@
+{"description":"make.fun one-line entry: One Line on Next Week — Bitcoin and AI Agents","engines":{"node":">=22.18"},"license":"MIT","name":"kestrel-next-week-20261205","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
